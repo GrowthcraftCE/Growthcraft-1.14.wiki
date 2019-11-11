@@ -6,3 +6,6 @@ The concept behind Growthcraft Fishtrap is to have a simple block that you can p
 ## Devices
 ### Fishtrap
 
+#### Crafting
+The fishtrap is crafted using ...
+
