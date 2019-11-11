@@ -1,0 +1,1 @@
+Growthcraft Core is the main module that handles all of the class inheritance between the Growthcraft family of modules. It also contains blocks and items that common between all of the sub-modules as well.
